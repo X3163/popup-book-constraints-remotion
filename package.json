@@ -1,0 +1,26 @@
+{
+  "name": "popup-book-constraints-remotion",
+  "version": "1.0.0",
+  "description": "Remotion 3D pop-up book recreation: 立体书：约束越多，作品越能脱颖而出",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render src/index.ts PopupBookConstraints out/popup-book-constraints.mp4",
+    "render": "remotion render src/index.ts PopupBookConstraints out/popup-book-constraints.mp4 --gl=angle",
+    "still": "remotion still src/index.ts PopupBookConstraints out/still.png --gl=angle"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "4.0.240",
+    "@remotion/three": "4.0.240",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.240",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/three": "^0.170.0",
+    "typescript": "^5.6.3"
+  }
+}
